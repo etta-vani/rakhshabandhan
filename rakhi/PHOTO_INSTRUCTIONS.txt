@@ -1,0 +1,36 @@
+PHOTO SETUP — IMPORTANT
+
+Put exactly 11 photos inside:
+
+assets/photos/
+
+Rename your photos exactly:
+
+image1.jpg
+image2.jpg
+image3.jpg
+image4.jpg
+image5.jpg
+image6.jpg
+image7.jpg
+image8.jpg
+image9.jpg
+image10.jpg
+image11.jpg
+
+WHERE THEY APPEAR:
+
+image1.jpg
+= Opening/Gift 1 photo
+
+image2.jpg to image11.jpg
+= The 10 photos shown in Gift 2
+
+IMPORTANT:
+- Keep the names exactly as written.
+- Keep all 11 files inside assets/photos/.
+- JPG is recommended.
+- If your photos are PNG files, either convert them to JPG or change
+  ".jpg" to ".png" in assets/script.js.
+- Do not put the photos directly inside assets/.
+- Open index.html after adding the photos.

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Something For You 🧡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="bg-pattern"></div>
+
+<button id="backBtn" onclick="goTo('screen-gifts')">← Back to gifts</button>
+
+<div class="app">
+
+  <!-- ============ SCREEN 1: INTRO ============ -->
+  <section id="screen-intro" class="screen active">
+    <div class="card">
+      <div class="mascot-wrap">
+        <svg class="mascot" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="60" cy="108" rx="34" ry="7" fill="#00000012"/>
+          <circle cx="60" cy="62" r="46" fill="#F2A65A"/>
+          <circle cx="60" cy="62" r="46" fill="none" stroke="#C1392B" stroke-width="3"/>
+          <circle cx="43" cy="58" r="6" fill="#4a2418"/>
+          <circle cx="77" cy="58" r="6" fill="#4a2418"/>
+          <circle cx="45" cy="53" r="1.6" fill="#fff"/>
+          <circle cx="79" cy="53" r="1.6" fill="#fff"/>
+          <path d="M46 76 Q60 88 74 76" stroke="#4a2418" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <circle cx="30" cy="70" r="6" fill="#E2725B" opacity=".55"/>
+          <circle cx="90" cy="70" r="6" fill="#E2725B" opacity=".55"/>
+          <path d="M60 16 l4 10 l10 1 l-8 7 l3 10 l-9 -6 l-9 6 l3 -10 l-8 -7 l10 -1 z" fill="#E8A93B"/>
+        </svg>
+        <div class="bubble">Hi&nbsp;&mdash; wanna see what's inside? 👀</div>
+      </div>
+      <h1 class="msg-title">A little something is waiting for you...</h1>
+      <p>Go on. You know you're curious.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="goTo('screen-gifts')">Yes 😍</button>
+        <button class="btn-ghost" onclick="goTo('screen-no')">No 🙅</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2: NO CLICKED ============ -->
+  <section id="screen-no" class="screen">
+    <div class="card">
+      <svg class="mascot" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="108" rx="34" ry="7" fill="#00000012"/>
+        <circle cx="60" cy="62" r="46" fill="#F2A65A"/>
+        <circle cx="60" cy="62" r="46" fill="none" stroke="#C1392B" stroke-width="3"/>
+        <path d="M37 52 L49 58" stroke="#4a2418" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M83 52 L71 58" stroke="#4a2418" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="45" cy="60" r="4.5" fill="#4a2418"/>
+        <circle cx="75" cy="60" r="4.5" fill="#4a2418"/>
+        <path d="M48 82 Q60 74 72 82" stroke="#4a2418" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <circle cx="28" cy="72" r="6" fill="#E2725B" opacity=".6"/>
+        <circle cx="92" cy="72" r="6" fill="#E2725B" opacity=".6"/>
+      </svg>
+      <h1 class="msg-title">Excuse me?! 😤</h1>
+      <p>How <em>dare</em> you say no. There's no escaping this one.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="goTo('screen-gifts')">Okay okay... Yes 😅</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 3: CHOOSE A GIFT ============ -->
+  <section id="screen-gifts" class="screen wide">
+    <h1 class="gift-heading" style="text-align:center;">Pick a gift, any gift 🎁</h1>
+    <p class="gift-sub">(no backsies once you peek)</p>
+    <div class="gift-grid">
+
+      <button class="gift-box" onclick="openGift(this,'screen-gift1')">
+        <div class="box-art">
+          <svg viewBox="0 0 140 130" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="50" width="112" height="70" rx="6" fill="#C1392B"/>
+            <rect x="14" y="50" width="112" height="18" fill="#8f2a1f"/>
+            <rect x="60" y="50" width="20" height="70" fill="#E8A93B"/>
+            <rect x="8" y="34" width="124" height="24" rx="6" fill="#E2725B"/>
+            <rect x="60" y="34" width="20" height="24" fill="#E8A93B"/>
+            <path d="M70 34 C50 10 30 20 40 34 Z" fill="#E8A93B"/>
+            <path d="M70 34 C90 10 110 20 100 34 Z" fill="#E8A93B"/>
+          </svg>
+        </div>
+        <div class="gift-label">Gift One</div>
+      </button>
+
+      <button class="gift-box" onclick="openGift(this,'screen-gift2')">
+        <div class="box-art">
+          <svg viewBox="0 0 140 130" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="50" width="112" height="70" rx="6" fill="#E2725B"/>
+            <rect x="14" y="50" width="112" height="18" fill="#b34d3c"/>
+            <rect x="60" y="50" width="20" height="70" fill="#FBF3E7"/>
+            <rect x="8" y="34" width="124" height="24" rx="6" fill="#C1392B"/>
+            <rect x="60" y="34" width="20" height="24" fill="#FBF3E7"/>
+            <path d="M70 34 C50 10 30 20 40 34 Z" fill="#FBF3E7"/>
+            <path d="M70 34 C90 10 110 20 100 34 Z" fill="#FBF3E7"/>
+          </svg>
+        </div>
+        <div class="gift-label">Gift Two</div>
+      </button>
+
+      <button class="gift-box" onclick="openGift(this,'screen-gift3')">
+        <div class="box-art">
+          <svg viewBox="0 0 140 130" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="50" width="112" height="70" rx="6" fill="#E8A93B"/>
+            <rect x="14" y="50" width="112" height="18" fill="#c48a2c"/>
+            <rect x="60" y="50" width="20" height="70" fill="#C1392B"/>
+            <rect x="8" y="34" width="124" height="24" rx="6" fill="#F2A65A"/>
+            <rect x="60" y="34" width="20" height="24" fill="#C1392B"/>
+            <path d="M70 34 C50 10 30 20 40 34 Z" fill="#C1392B"/>
+            <path d="M70 34 C90 10 110 20 100 34 Z" fill="#C1392B"/>
+          </svg>
+        </div>
+        <div class="gift-label">Gift Three</div>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 4: GIFT 1 — RAKHI WISH ============ -->
+  <section id="screen-gift1" class="screen">
+    <div class="wish-card">
+      <svg class="rakhi-motif" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="75" cy="75" r="42" fill="#E8A93B"/>
+        <circle cx="75" cy="75" r="42" fill="none" stroke="#C1392B" stroke-width="4"/>
+        <circle cx="75" cy="75" r="26" fill="#FBF3E7"/>
+        <circle cx="75" cy="75" r="12" fill="#C1392B"/>
+        <g fill="#E2725B">
+          <circle cx="75" cy="20" r="5"/><circle cx="75" cy="130" r="5"/>
+          <circle cx="20" cy="75" r="5"/><circle cx="130" cy="75" r="5"/>
+          <circle cx="34" cy="34" r="4"/><circle cx="116" cy="34" r="4"/>
+          <circle cx="34" cy="116" r="4"/><circle cx="116" cy="116" r="4"/>
+        </g>
+      </svg>
+      <div class="wish-top">
+        <div class="eyebrow">Happy Raksha Bandhan</div>
+        <h1>To My</h1>
+        <span class="script">Brother</span>
+      </div>
+      <div class="wish-body">
+        <div class="wish-text">
+          <p>Here's to more fights over the last piece of food, more eye-rolls,
+          more inside jokes nobody else gets — and a lifetime of you having my
+          back, even when you pretend not to. Happy Raksha Bandhan, Bhai 🧡</p>
+        </div>
+        <div class="polaroid">
+          <img id="gift1Photo" src="" alt="A photo of us">
+           <label class="photo-overlay" for="gift1Upload">📷 </label>
+        </div>
+      </div>
+      <div class="ribbon-tag">Happy Rakhi annaya</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-ghost" onclick="goTo('screen-gifts')">← Back to gifts</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 5: GIFT 2 — MEMORIES ============ -->
+  <section id="screen-gift2" class="screen wide">
+    <div class="clothesline">
+      <div class="memories-title">memories</div>
+      <div class="memories-sub">a few memories</div>
+      <div id="memoryGrid" class="memory-grid"><!-- filled by JS --></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-ghost" onclick="goTo('screen-gifts')">← Back to gifts</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 6: GIFT 3 — YOU ARE MY ============ -->
+  <section id="screen-gift3" class="screen">
+    <div class="youaremy-card">
+      <div class="youaremy-title">You are my...</div>
+      <svg class="mascot-center" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="108" rx="34" ry="7" fill="#00000012"/>
+        <circle cx="60" cy="62" r="46" fill="#F2A65A"/>
+        <circle cx="60" cy="62" r="46" fill="none" stroke="#C1392B" stroke-width="3"/>
+        <circle cx="43" cy="58" r="6" fill="#4a2418"/>
+        <circle cx="77" cy="58" r="6" fill="#4a2418"/>
+        <circle cx="45" cy="53" r="1.6" fill="#fff"/>
+        <circle cx="79" cy="53" r="1.6" fill="#fff"/>
+        <path d="M46 76 Q60 88 74 76" stroke="#4a2418" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <circle cx="30" cy="70" r="6" fill="#E2725B" opacity=".55"/>
+        <circle cx="90" cy="70" r="6" fill="#E2725B" opacity=".55"/>
+      </svg>
+      <div class="tag-cloud">
+        <span class="tag">google maps when I'm lost</span>
+        <span class="tag">bank account</span>
+        <span class="tag">food/clothes thief</span>
+        <span class="tag">partner in crime</span>
+        <span class="tag">person I'd fight for</span>
+        <span class="tag">entertainment source</span>
+        <span class="tag">bestie by choice</span>
+        <span class="tag">stealer</span>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-ghost" onclick="goTo('screen-gifts')">← Back to gifts</button>
+    </div>
+  </section>
+</div>
+<script src="assets/script.js"></script>
+
+</body>
+</html>
